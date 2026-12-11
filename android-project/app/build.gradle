@@ -12,7 +12,7 @@ android {
         minSdkVersion 21
         targetSdkVersion 35
         versionCode 27
-        versionName "4.0.2"
+        versionName "4.0.3"
         externalNativeBuild {
             ndkBuild {
                 arguments "APP_PLATFORM=android-21"
